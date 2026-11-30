@@ -115,6 +115,14 @@
 
 ≻───── ⋆✩⋆ ─────≺
 
+<img width="859" height="470" alt="image" src="https://github.com/user-attachments/assets/76bfe8a7-0ebf-4f8d-95b5-870e55c08e48" />
+
+≻───── ⋆✩⋆ ─────≺
+
+<img width="1076" height="1091" alt="image" src="https://github.com/user-attachments/assets/3b7a9c71-738e-479f-a7eb-ed75d355a725" />
+
+≻───── ⋆✩⋆ ─────≺
+
 [panty C+H:](https://github.com/falcon-ft) heh, nerd ill show you how to do it H3Y ITS ME, V3RITY! wait, whats happening to me? i- Y0UR P3RSON4L HELPER FRIEND 4SK M3- wait, no! im turning into-
 
 [kris (me/persona) C+H:](https://github.com/falcon-ft) tampons and pads are for geeks
