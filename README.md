@@ -1,4 +1,3 @@
-ᴀʟʟ ᴏғ ᴍʏ ᴘᴏɴʏᴛᴏᴡɴ (ᴀɴᴅ ᴍᴏʀᴇ) ᴍᴇᴍᴏʀɪᴇs ᴡɪʟʟ ʙᴇ ɪɴ ʜᴇʀᴇ <3
 
 ≻───── ⋆✩⋆ ─────≺
 
@@ -108,6 +107,14 @@
 
 ≻───── ⋆✩⋆ ─────≺
 
+<img width="357" height="277" alt="image" src="https://github.com/user-attachments/assets/f76c62b0-f7be-47e9-b6ee-b02f376b250c" />
+
+≻───── ⋆✩⋆ ─────≺
+
+<img width="728" height="584" alt="image" src="https://github.com/user-attachments/assets/1fc95ede-83c5-409e-9674-133a3c6ef259" />
+
+≻───── ⋆✩⋆ ─────≺
+
 [panty C+H:](https://github.com/falcon-ft) heh, nerd ill show you how to do it H3Y ITS ME, V3RITY! wait, whats happening to me? i- Y0UR P3RSON4L HELPER FRIEND 4SK M3- wait, no! im turning into-
 
 [kris (me/persona) C+H:](https://github.com/falcon-ft) tampons and pads are for geeks
@@ -137,6 +144,10 @@
 [Low effort oc ,, iwc:](https://github.com/BloomingCrown) Like Stalin eyes
 
 [mr.ant tenna C+H:](https://github.com/falcon-ft) ok fine im gonna unleash my alpha side fr this time
+
+[*****](https://github.com/falcon-ft) cum cum sahur
+
+[Cheddar](https://github.com/CheddarChez) Did yall know im pregnant verity and yall should not be scared of me
 
 <img width="1198" height="338" alt="image" src="https://github.com/user-attachments/assets/9574e1d9-c420-4e11-8989-30b18aa4ea0b" />
 
