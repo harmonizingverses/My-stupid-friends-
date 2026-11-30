@@ -1,7 +1,5 @@
 ᴀʟʟ ᴏғ ᴍʏ ᴘᴏɴʏᴛᴏᴡɴ (ᴀɴᴅ ᴍᴏʀᴇ) ᴍᴇᴍᴏʀɪᴇs ᴡɪʟʟ ʙᴇ ɪɴ ʜᴇʀᴇ <3
 
-<img width="736" height="157" alt="image" src="https://github.com/user-attachments/assets/179f5cba-c793-4f3d-ad84-762569ad71d1" />
-
 ≻───── ⋆✩⋆ ─────≺
 
 <img width="867" height="830" alt="image" src="https://github.com/user-attachments/assets/6a8b054e-fc9f-4cef-8937-9637e76a8291" />
